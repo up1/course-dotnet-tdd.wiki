@@ -1,5 +1,10 @@
 # VS Code with GitHub Copilot Chat
 
+## Instruction files
+* `.github/copilot-instructions.md`
+  * Automatically applies to all chat requests in the workspace
+  * Stored within the workspace
+
 
 
 
