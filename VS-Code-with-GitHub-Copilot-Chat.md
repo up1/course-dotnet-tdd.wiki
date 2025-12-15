@@ -5,6 +5,7 @@
   * Automatically applies to all chat requests in the workspace
   * Stored within the workspace
 * [Custom instruction](https://docs.github.com/en/copilot/tutorials/customization-library/custom-instructions)
+* [wesome GitHub Copilot Customizations](https://github.com/github/awesome-copilot/blob/main/README.md)
 
 
 
