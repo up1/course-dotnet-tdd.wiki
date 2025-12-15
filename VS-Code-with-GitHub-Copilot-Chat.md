@@ -4,6 +4,7 @@
 * `.github/copilot-instructions.md`
   * Automatically applies to all chat requests in the workspace
   * Stored within the workspace
+* [Custom instruction](https://docs.github.com/en/copilot/tutorials/customization-library/custom-instructions)
 
 
 
