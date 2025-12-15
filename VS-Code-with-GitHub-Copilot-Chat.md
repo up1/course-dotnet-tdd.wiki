@@ -14,4 +14,4 @@
 
 ## Reference websites
 * [Use custom instructions in VS Code](https://code.visualstudio.com/docs/copilot/customization/custom-instructions)
-* [Instructions og Copilot Chat](https://github.com/github/awesome-copilot/tree/main/instructions)
+* [Instructions of Copilot Chat](https://github.com/github/awesome-copilot/tree/main/instructions)
