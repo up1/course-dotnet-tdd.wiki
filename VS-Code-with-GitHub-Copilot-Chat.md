@@ -8,7 +8,8 @@
 * [wesome GitHub Copilot Customizations](https://github.com/github/awesome-copilot/blob/main/README.md)
 
 
-## Prompts
+## Prompts 
+* https://github.com/github/awesome-copilot/tree/main/prompts
 
 ### Generate commit message -> add files -> commit
 * [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
