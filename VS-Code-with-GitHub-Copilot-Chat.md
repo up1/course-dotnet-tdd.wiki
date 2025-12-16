@@ -35,6 +35,12 @@ Steps to implement Git Flow:
 
 ```
 
+Run in agent mode
+```
+#file:git-add-commit.prompt.md
+```
+
+
 ## Custom Agent
 * https://github.com/github/awesome-copilot/tree/main/agents
 
