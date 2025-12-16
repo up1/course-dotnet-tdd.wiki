@@ -50,3 +50,4 @@ Run in agent mode
 ## Reference websites
 * [Use custom instructions in VS Code](https://code.visualstudio.com/docs/copilot/customization/custom-instructions)
 * [Instructions of Copilot Chat](https://github.com/github/awesome-copilot/tree/main/instructions)
+* [Different customization methods work best for different scenarios](https://code.visualstudio.com/docs/copilot/customization/overview#_usage-scenarios)
